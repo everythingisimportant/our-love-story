@@ -10,10 +10,10 @@ Open `index.html` directly in a browser:
 Start-Process .\index.html
 ```
 
-If this project is deployed with GitHub Pages, the live link will be:
+Live GitHub Pages link:
 
 ```text
-https://YOUR_GITHUB_USERNAME.github.io/our-love-story/
+https://everythingisimportant.github.io/our-love-story/
 ```
 
 ## Customize
@@ -42,7 +42,14 @@ https://YOUR_GITHUB_USERNAME.github.io/our-love-story/
 
 ## Deploy To GitHub Pages
 
-GitHub CLI was not available in this environment when the project was created. To publish later:
+This project is already pushed to GitHub and GitHub Pages is enabled:
+
+```text
+https://github.com/everythingisimportant/our-love-story
+https://everythingisimportant.github.io/our-love-story/
+```
+
+If republishing from another machine later:
 
 ```powershell
 gh repo create our-love-story --public --source . --remote origin --push
