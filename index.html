@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Our Love Story - a sweet romantic couple website for Nhat and Nguyet.">
+  <title>Our Love Story | You & Me</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="logo" href="#home" aria-label="Our Love Story home">
+        <span class="logo-mark" aria-hidden="true">♥</span>
+        <span>Our Love Story</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu" id="nav-menu">
+        <a href="#home">Home</a>
+        <a href="#story">Our Story</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#messages">Messages</a>
+        <button class="theme-toggle" type="button" aria-label="Toggle dark mode">
+          <span class="theme-icon" aria-hidden="true">🌙</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-reveal" id="home" aria-labelledby="hero-title">
+      <div class="floating-hearts" aria-hidden="true">
+        <span>♥</span><span>♡</span><span>♥</span><span>♡</span><span>♥</span><span>♡</span>
+      </div>
+      <div class="hero-content">
+        <div class="hero-copy">
+          <p class="eyebrow">A tiny universe for two</p>
+          <h1 id="hero-title"><span class="typewriter" data-text="You & Me"></span></h1>
+          <p class="hero-subtitle">Every moment with you is a treasure ♥</p>
+          <a class="primary-btn" href="#story">Begin the story</a>
+        </div>
+        <figure class="hero-photo">
+          <!-- REPLACE: hero couple photo goes here -->
+          <img src="assets/images/hero-placeholder.jpg" alt="Romantic couple placeholder">
+          <figcaption>Little memories, big feelings</figcaption>
+        </figure>
+      </div>
+      <a class="scroll-down" href="#story" aria-label="Scroll to Our Story">⌄</a>
+    </section>
+
+    <section class="story section-reveal" id="story" aria-labelledby="story-title">
+      <div class="section-heading">
+        <p class="eyebrow">Chapter one</p>
+        <h2 id="story-title">How It All Began 💕</h2>
+      </div>
+      <div class="story-grid">
+        <article class="glass-card story-text">
+          <!-- PLACEHOLDER TEXT: customize this romantic story -->
+          <p>
+            It started with a simple hello and somehow became the softest place to come home to.
+            Between tiny jokes, quiet walks, sleepy calls, and all the little ordinary days, love
+            kept growing like a secret garden made just for us.
+          </p>
+          <p>
+            This page keeps a few of those moments safe until it is ready to hold your real photos,
+            real dates, and real words.
+          </p>
+          <div class="days-counter" aria-live="polite">
+            <span class="counter-number" data-start-date="2022-02-14">0</span>
+            <span class="counter-label">days together</span>
+          </div>
+        </article>
+        <figure class="story-image glass-card">
+          <!-- REPLACE: story image of the couple goes here -->
+          <img src="assets/images/gallery-1.jpg" alt="Couple story placeholder">
+        </figure>
+      </div>
+    </section>
+
+    <section class="gallery section-reveal" id="gallery" aria-labelledby="gallery-title">
+      <div class="section-heading">
+        <p class="eyebrow">Saved smiles</p>
+        <h2 id="gallery-title">Our Memories 📸</h2>
+      </div>
+      <div class="gallery-grid">
+        <button class="memory-card" type="button" data-full="assets/images/gallery-1.jpg" data-caption="Our first date 🌹">
+          <!-- REPLACE: memory photo 1 -->
+          <img src="assets/images/gallery-1.jpg" alt="Our first date placeholder">
+          <span class="memory-overlay"><span>♥</span> Our first date 🌹</span>
+        </button>
+        <button class="memory-card tall" type="button" data-full="assets/images/gallery-2.jpg" data-caption="Weekend getaway ✈️">
+          <!-- REPLACE: memory photo 2 -->
+          <img src="assets/images/gallery-2.jpg" alt="Weekend getaway placeholder">
+          <span class="memory-overlay"><span>♥</span> Weekend getaway ✈️</span>
+        </button>
+        <button class="memory-card" type="button" data-full="assets/images/gallery-3.jpg" data-caption="Laughing until sunset 🌅">
+          <!-- REPLACE: memory photo 3 -->
+          <img src="assets/images/gallery-3.jpg" alt="Sunset memory placeholder">
+          <span class="memory-overlay"><span>♥</span> Laughing until sunset 🌅</span>
+        </button>
+        <button class="memory-card wide" type="button" data-full="assets/images/gallery-4.jpg" data-caption="Tiny ordinary magic ✨">
+          <!-- REPLACE: memory photo 4 -->
+          <img src="assets/images/gallery-4.jpg" alt="Everyday memory placeholder">
+          <span class="memory-overlay"><span>♥</span> Tiny ordinary magic ✨</span>
+        </button>
+      </div>
+      <p class="replace-note">[ Replace these with your own photos later! ]</p>
+    </section>
+
+    <section class="timeline-section section-reveal" id="timeline" aria-labelledby="timeline-title">
+      <div class="section-heading">
+        <p class="eyebrow">Milestones</p>
+        <h2 id="timeline-title">Our Journey Together 🗓️</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item">
+          <div class="timeline-card glass-card">
+            <span class="timeline-icon">💌</span>
+            <time datetime="2022-02-14">Feb 14, 2022</time>
+            <h3>We first met</h3>
+            <p>One small moment quietly changed the shape of everything.</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-card glass-card">
+            <span class="timeline-icon">☕</span>
+            <time datetime="2022-03-01">Mar 1, 2022</time>
+            <h3>Our first date</h3>
+            <p>Coffee tasted sweeter because the conversation would not stop.</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-card glass-card">
+            <span class="timeline-icon">💍</span>
+            <time datetime="2022-04-10">Apr 10, 2022</time>
+            <h3>Started dating</h3>
+            <p>Two hearts made the tiniest promise and kept choosing it.</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-card glass-card">
+            <span class="timeline-icon">🌍</span>
+            <time datetime="2022-08-20">Aug 20, 2022</time>
+            <h3>First trip together</h3>
+            <p>A new place, familiar hands, and a suitcase full of laughter.</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-card glass-card">
+            <span class="timeline-icon">🏠</span>
+            <time datetime="2023-02-14">Feb 14, 2023</time>
+            <h3>One year anniversary</h3>
+            <p>A whole year of tiny memories became one very big love.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="letter-section section-reveal" id="messages" aria-labelledby="letter-title">
+      <div class="section-heading">
+        <p class="eyebrow">A secret note</p>
+        <h2 id="letter-title">A Letter For You 💌</h2>
+      </div>
+      <div class="envelope" tabindex="0" aria-label="Hover or focus to open the love letter">
+        <div class="envelope-flap"></div>
+        <article class="letter-paper">
+          <h3>My favorite person,</h3>
+          <!-- PLACEHOLDER TEXT: customize this letter -->
+          <p>
+            If love could be kept in a jar, mine would glow like warm gold on rainy days.
+            Thank you for being the soft laugh, the brave heart, and the home inside every day.
+          </p>
+          <p class="signature">Always, me ♥</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <aside class="music-player" aria-label="Mini music player">
+    <button class="music-btn" type="button" aria-label="Play or pause our song">▶</button>
+    <div class="song-info">
+      <strong>♪ Our Song</strong>
+      <span class="progress-track"><span class="progress-fill"></span></span>
+    </div>
+  </aside>
+
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Photo preview" hidden>
+    <button class="lightbox-close" type="button" aria-label="Close photo preview">×</button>
+    <img src="" alt="">
+    <p></p>
+  </div>
+
+  <footer class="footer">
+    <a class="back-to-top" href="#top" aria-label="Back to top">↑</a>
+    <p>Made with <span class="footer-heart">♥</span> for Nhật & Nguyệt</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
