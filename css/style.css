@@ -446,6 +446,185 @@ body.dark .hero {
   font-weight: 600;
 }
 
+/* ===== CUTE SECTIONS ===== */
+.little-things {
+  background:
+    linear-gradient(180deg, rgba(255, 228, 225, 0.28), transparent),
+    var(--bg);
+}
+
+.little-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  width: min(1120px, 100%);
+  margin: 0 auto;
+}
+
+.tiny-note {
+  position: relative;
+  overflow: hidden;
+  min-height: 220px;
+  padding: 26px;
+}
+
+.tiny-note::after {
+  content: "";
+  position: absolute;
+  right: -34px;
+  bottom: -42px;
+  width: 120px;
+  height: 120px;
+  border-radius: 42% 58% 52% 48%;
+  background: rgba(255, 105, 180, 0.12);
+  transform: rotate(18deg);
+}
+
+.tiny-note-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  margin-bottom: 18px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, rgba(255, 215, 0, 0.34), rgba(255, 105, 180, 0.28));
+  color: var(--hot-pink);
+  font-size: 1.7rem;
+}
+
+.tiny-note h3 {
+  margin: 0 0 10px;
+  font-size: 1.15rem;
+}
+
+.tiny-note p {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  color: var(--muted);
+}
+
+.date-jar-section {
+  padding-top: 40px;
+}
+
+.date-jar {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 250px;
+  align-items: center;
+  gap: 28px;
+  width: min(980px, 100%);
+  margin: 0 auto;
+  padding: clamp(26px, 5vw, 48px);
+}
+
+.date-jar h2 {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: clamp(2.8rem, 7vw, 5rem);
+  line-height: 1.05;
+}
+
+.date-jar-copy p:not(.eyebrow) {
+  max-width: 520px;
+  color: var(--muted);
+}
+
+.date-jar-button {
+  border: 0;
+  cursor: pointer;
+}
+
+.jar-visual {
+  position: relative;
+  height: 260px;
+}
+
+.jar-lid {
+  position: absolute;
+  top: 24px;
+  left: 50%;
+  width: 130px;
+  height: 30px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--gold), var(--rose-gold));
+  transform: translateX(-50%);
+  box-shadow: 0 12px 24px rgba(201, 160, 160, 0.22);
+}
+
+.jar-glass {
+  position: absolute;
+  top: 56px;
+  left: 50%;
+  width: 170px;
+  height: 180px;
+  border: 3px solid rgba(255, 255, 255, 0.8);
+  border-radius: 28px 28px 44px 44px;
+  background:
+    linear-gradient(145deg, rgba(255, 255, 255, 0.42), rgba(255, 182, 193, 0.22)),
+    rgba(255, 255, 255, 0.18);
+  transform: translateX(-50%);
+  backdrop-filter: blur(10px);
+}
+
+.jar-heart {
+  position: absolute;
+  color: var(--hot-pink);
+  font-size: 2.1rem;
+  animation: jarFloat 3.2s ease-in-out infinite;
+}
+
+.jar-heart.h1 { top: 112px; left: 74px; animation-delay: 0s; }
+.jar-heart.h2 { top: 154px; left: 134px; animation-delay: 0.7s; }
+.jar-heart.h3 { top: 96px; right: 72px; animation-delay: 1.2s; }
+
+.date-idea {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding: 18px 20px;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.38);
+  color: var(--text);
+  font-weight: 700;
+  text-align: center;
+}
+
+.future-section {
+  padding-top: 42px;
+}
+
+.wish-list {
+  display: grid;
+  gap: 14px;
+  width: min(820px, 100%);
+  margin: 0 auto;
+}
+
+.wish-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 18px 20px;
+  cursor: pointer;
+}
+
+.wish-item input {
+  width: 22px;
+  height: 22px;
+  accent-color: var(--hot-pink);
+}
+
+.wish-item span {
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.wish-item input:checked + span {
+  color: var(--hot-pink);
+  text-decoration: line-through;
+}
+
 /* ===== TIMELINE ===== */
 .timeline {
   position: relative;
@@ -763,6 +942,11 @@ body.dark .hero {
   100% { transform: translate(-50%, -150%) scale(1.7); opacity: 0; }
 }
 
+@keyframes jarFloat {
+  0%, 100% { transform: translateY(0) rotate(-8deg); }
+  50% { transform: translateY(-14px) rotate(8deg); }
+}
+
 /* ===== RESPONSIVE ===== */
 @media (max-width: 1024px) {
   .hero-content,
@@ -777,6 +961,19 @@ body.dark .hero {
 
   .gallery-grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+
+  .little-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .date-jar {
+    grid-template-columns: 1fr;
+  }
+
+  .jar-visual {
+    width: min(280px, 100%);
+    margin: 0 auto;
   }
 }
 
@@ -848,6 +1045,10 @@ body.dark .hero {
   .gallery-grid {
     grid-template-columns: 1fr;
     grid-auto-rows: 250px;
+  }
+
+  .little-grid {
+    grid-template-columns: 1fr;
   }
 
   .memory-card.tall,

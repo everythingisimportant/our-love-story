@@ -146,6 +146,33 @@ document.addEventListener("keydown", (event) => {
   if (event.key === "Escape" && !lightbox.hidden) closeLightbox();
 });
 
+// ===== DATE JAR =====
+const dateJarButton = document.querySelector(".date-jar-button");
+const dateIdea = document.querySelector(".date-idea");
+const dateIdeas = [
+  "Midnight snacks and one favorite movie.",
+  "A tiny coffee date with one new photo together.",
+  "Cook something simple and rate it like food critics.",
+  "A slow walk with no destination, just stories.",
+  "Write each other one cute note and hide it somewhere.",
+  "Pick a random song and dance for exactly one minute."
+];
+let dateIdeaIndex = 0;
+
+if (dateJarButton && dateIdea) {
+  dateJarButton.addEventListener("click", () => {
+    dateIdeaIndex = (dateIdeaIndex + 1) % dateIdeas.length;
+    dateIdea.textContent = dateIdeas[dateIdeaIndex];
+    dateIdea.animate(
+      [
+        { transform: "translateY(8px)", opacity: 0.45 },
+        { transform: "translateY(0)", opacity: 1 }
+      ],
+      { duration: 260, easing: "ease-out" }
+    );
+  });
+}
+
 // ===== HERO PARALLAX =====
 const heroPhoto = document.querySelector(".hero-photo");
 
